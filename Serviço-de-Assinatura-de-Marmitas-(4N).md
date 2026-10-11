@@ -26,24 +26,24 @@ O bloco N1 - Entrega 1 é composto pelo protótipo com a sequência de telas do 
 
 <br>
 
-![Onboarding](onboarding.png)
+![Onboarding](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/onboarding.png)
 
 * Escolha de preferências e montagem do pedido: etapa em que o usuário escolhe suas preferências de cardápio, escolhe os pratos, acompanhamentos, sobremesas e revisa seu pedido.
 
 <br>
 
-![Escolha de preferências e montagem do pedido](escolha.png)
+![Escolha de preferências e montagem do pedido](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/escolha.png)
 
 * Cadastro de endereço e pagamento: etapa em que o usuário cadastra seu endereço, faz o pagamento do pedido com o cartão e revisa sua assinatura.
 
 <br>
 
-![Cadastro de endereço e pagamento](endereco.png)
+![Cadastro de endereço e pagamento](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/endereco.png)
 
 ### 3. Vídeo de apresentação
 * **Vídeo da N1 - Entrega 1:** [Assistir ao Vídeo Explicativo](https://youtu.be/fnZCeVywArA)
 
 ### 4. Diagrama de classes
-![Diagrama de classes](diagrama.jpeg)
+![Diagrama de classes](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/diagrama.jpeg)
 
 ---
