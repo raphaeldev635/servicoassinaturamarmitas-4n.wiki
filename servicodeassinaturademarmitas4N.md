@@ -60,7 +60,7 @@ O bloco N2 - Entrega 3 é composto pelos Diagramas de Sequência e Diagrama de C
 
 ### Notas
 
-Checklist: ![Checklist](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/checklist-entrega-3.pdf)
+Checklist: [visualizar checklist](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/checklist-entrega-3.pdf)
 
 ### Diagramas de Sequência:
 
