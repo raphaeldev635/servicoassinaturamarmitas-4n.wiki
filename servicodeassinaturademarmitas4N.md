@@ -167,7 +167,7 @@ ProjetoAssinaturaRefeicoesJava/
 
 - O fim da entrada também é tratado (`Ctrl+D` em terminais Unix ou `Ctrl+Z` seguido de Enter no Prompt de Comando do Windows).
 
-### 4. Fluxo de contratação — 11 etapas
+### 4. Fluxo de contratação
 
 1. **Identificação:** informar CPF e celular.
 2. **Confirmação SMS:** informar o código simulado.
