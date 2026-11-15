@@ -66,16 +66,9 @@ Checklist: [visualizar checklist](https://github.com/raphaeldev635/servicoassina
 
 ![Diagrama de Sequência](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/diagrama-de-sequencia.png)
 
-### Diagramas de Classes de Projeto:
+### Diagrama de Classes de Projeto:
 
-#### Diagrama de Classes de Projeto Onboarding
-![Diagrama de Classes de Projeto](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/diagrama-de-classes-de-projeto-onboarding.png)
-
-#### Diagrama de Classes de Projeto Preferências Alimentares e Pedido
-![Diagrama de Classes de Projeto](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/diagrama-de-classes-de-projeto-preferencias-alimentares-pedido.png)
-
-#### Diagrama de Classes de Projeto Endereço e Pagamento
-![Diagrama de Classes de Projeto](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/diagrama-de-classes-de-projeto-endereco-pagamento.png)
+![Diagrama de Classes de Projeto](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/diagrama-de-classes-de-projeto.png)
 
 ---
 
