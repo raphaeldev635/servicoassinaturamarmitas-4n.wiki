@@ -78,6 +78,9 @@ Checklist: [visualizar checklist](https://github.com/raphaeldev635/servicoassina
 
 O bloco N2 - Entrega 4 é composto pela implementação do cenário do caso de uso.
 
+### Vídeo de apresentação
+* **Vídeo da N2 - Entrega 4:** [Assistir ao Vídeo Explicativo](https://youtu.be/VFYdRepPX0A)
+
 Executável: [baixar AssinaturaRefeicoes.jar](https://github.com/raphaeldev635/servicoassinaturamarmitas-4n/blob/main/implementacao/ProjetoAssinaturaRefeicoesJava/AssinaturaRefeicoes.jar)
 
 ### Execução
